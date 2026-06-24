@@ -6,7 +6,9 @@ Historian is a fan-made browser extension and web app which allow for easy captu
 
 ## Installation
 
-The Chrome extension is availalble [here](https://chromewebstore.google.com/detail/colony-historian/olhlbckekdlekoaifaoboooalbeboefj). Chrome is currently the only browser supported for this extension. Contributions to assist with porting the extension to other browsers are welcome!
+The Chrome extension is available [here](https://chromewebstore.google.com/detail/colony-historian/olhlbckekdlekoaifaoboooalbeboefj).
+
+Firefox (version 140 or later) is also supported. The extension is not yet published to Firefox Add-ons, so for now it must be loaded manually: clone or download this repository, navigate to `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…**, and select the `manifest.json` file. Note that temporary add-ons are removed when Firefox restarts.
 
 ## Usage
 

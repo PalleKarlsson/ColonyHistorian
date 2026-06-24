@@ -10,6 +10,5 @@
 - Improve bank and hand appearance (count clarity on icons, maybe dynamic icons for player hand?)
 - Decrease log size (remove unused lines, compress)
 - Improve performance when rapidly scrolling through turns
-- Get extension to work in firefox (may have to figure out how to do extension without MAIN world directive)
 - Consider hosting log storage and replayer
 - Handle connection drop
